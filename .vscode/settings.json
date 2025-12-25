@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "cpstd.h": "c",
+        "ngspice.h": "c",
+        "smpdefs.h": "c"
+    }
+}
